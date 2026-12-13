@@ -65,8 +65,6 @@ nav button: hover {
 .sidebar {
     position: fixed;
     inset: 0;
-    z-index: 1000;
-    backdrop-filter: blur(5px);
     background: rgba(0, 0, 0, 0.5);
     opacity: 0;
     visibility: hidden;
@@ -150,7 +148,6 @@ nav button: hover {
     inset: 0;
     z-index: 1100;
     background: rgba(15, 23, 42, 0.7);
-    backdrop-filter: blur(6px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -174,14 +171,8 @@ nav button: hover {
     text-align: center;
     position: relative;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
-    transform: translateY(40px) scale(0.9);
     transition: 0.4s ease;
 }
-
-.popup.open .popupContent {
-    transform: translateY(0) scale(1);
-}
-
 .popupClose {
     position: absolute;
     top: 15px;
