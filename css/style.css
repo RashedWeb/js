@@ -1,0 +1,185 @@
+
+/** COMMON CSS STARTS HERE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "arial";
+}
+
+.container {
+    width: 1170px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+/** COMMON CSS ENDS HERE */
+
+
+nav {
+    background-color: black;
+    padding: 15px 0;
+}
+
+nav button {
+    font-size: 25px;
+    padding: 5px 10px;
+    background: rgba(129, 129, 129, 0.5);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+.sidebar {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(3px);
+    background-color: rgba(205, 203, 203, 0.769);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+}
+
+
+.sidebar.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+.sidebarCnt {
+    max-width: 350px;
+    height: 100vh;
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 15px;
+    transform: translateX(-100%);
+    transition: 0.45s ease-in;
+}
+
+.sidebar.open .sidebarCnt {
+    transform: translateX(0%);
+}
+
+
+.sidebarCnt .sidebarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebarCnt .sidebarHeader img {
+    max-width: 200px;
+}
+
+.sidebarCnt .sidebarHeader button {
+    width: 40px;
+    height: 40px;
+    background: #eee;
+    border-radius: 50%;
+    border: none;
+}
+
+
+.sidebarCnt .sidebarBody {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.sidebarCnt .sidebarBody a {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: black;
+}
+
+
+
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+.popup.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popupContent {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    transform: scale(0.7);
+    transition: 0.4s;
+}
+
+.popup.open .popupContent {
+    transform: scale(1);
+}
+
+.popupClose {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #eee;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.popupContent h2 {
+    margin-bottom: 15px;
+}
+
+.popupContent p {
+    margin-bottom: 20px;
+}
+
+.popupBtn {
+    padding: 10px 25px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
